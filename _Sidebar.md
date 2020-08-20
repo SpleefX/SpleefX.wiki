@@ -61,6 +61,7 @@
 * [Extension scoreboards](https://github.com/SpleefX/SpleefX/wiki/Extension-scoreboards)
    *  [Components](https://github.com/SpleefX/SpleefX/wiki/Extension-scoreboards#components)
    * [Placeholders](https://github.com/SpleefX/SpleefX/wiki/Extension-scoreboards#placeholders)
+* [Rewards](https://github.com/SpleefX/SpleefX/wiki/Rewards)
 ## GUI menus
 * [Join GUI](https://github.com/SpleefX/SpleefX/wiki/Join-GUI)
    * [What is the join GUI?](https://github.com/SpleefX/SpleefX/wiki/Join-GUI#what-is-the-join-gui)
