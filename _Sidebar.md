@@ -45,6 +45,7 @@
    * [Set spawn-points](https://github.com/SpleefX/SpleefX/wiki/Setup-your-arena#set-spawn-points)
    * [Set the arena lobby](https://github.com/SpleefX/SpleefX/wiki/Setup-your-arena#set-the-arena-lobby)
    * [Extras](https://github.com/SpleefX/SpleefX/wiki/Setup-your-arena#extras)
+* [Spawn-Point Scanner](https://github.com/SpleefX/SpleefX/wiki/Spawn-Point-Scanner)
 ## Extensions
 * [Understand extensions](https://github.com/SpleefX/SpleefX/wiki/Understand-extensions)
     * [What are extensions?](https://github.com/SpleefX/SpleefX/wiki/Understand-extensions#what-are-extensions)
