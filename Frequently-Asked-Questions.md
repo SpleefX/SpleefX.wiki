@@ -40,7 +40,8 @@ You can also do the opposite, have all blocks breakable by default and `deny-blo
 
 - **Case 2 (Splegg): Players use the shooting tool to destroy their way out of the arena**
 
-You can define certain blocks as `nonDestroyableBlocks`. The configuration is done inside `/SpleefX/extensions/standard/splegg.json`
+In `/splegg arena settings <arena>`, you can toggle the option to "make all blocks destroyable by default". 
+Once you set that, run `/splegg materials <arena>` and play with the breakable/unbreakable blocks (depending on how you set it in the settings GUI) 
 
 ## How can I reward winners?
 Moved to [Rewards](Rewards).
