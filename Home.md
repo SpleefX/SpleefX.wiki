@@ -5,51 +5,51 @@ This wiki consists of comprehensive guides and explanations of all the aspects t
 
 # Pages (A-Z)
 ## C
-* [Commands & Permissions](https://github.com/SpleefX/SpleefX/wiki/Commands-&-Permissions)
-* [Create an arena](https://github.com/SpleefX/SpleefX/wiki/Create-an-arena)
-* [Create your very own extension](https://github.com/SpleefX/SpleefX/wiki/Create-your-very-own-extension)
+* [Commands & Permissions](Commands-&-Permissions)
+* [Create an arena](Create-an-arena)
+* [Create your very own extension](Create-your-very-own-extension)
 
 ## D
-* [Double Jumps](https://github.com/SpleefX/SpleefX/wiki/Double-Jumps)
+* [Double Jumps](Double-Jumps)
 
 ## E
-* [Edit messages](https://github.com/SpleefX/SpleefX/wiki/Edit-messages)
-* [Extension commands](https://github.com/SpleefX/SpleefX/wiki/Extension-commands)
-* [Extension scoreboards](https://github.com/SpleefX/SpleefX/wiki/Extension-scoreboards)
-* [Edit arena structure](https://github.com/SpleefX/SpleefX/wiki/Edit-arena-structure)
+* [Edit messages](Edit-messages)
+* [Extension commands](Extension-commands)
+* [Extension scoreboards](Extension-scoreboards)
+* [Edit arena structure](Edit-arena-structure)
 
 ## F
-* [Feature list](https://github.com/SpleefX/SpleefX/wiki/Feature-list)
+* [Feature list](Feature-list)
 
 ## H
-* [How is SpleefX any special?](https://github.com/SpleefX/SpleefX/wiki/How-is-SpleefX-any-special)
+* [How is SpleefX any special?](How-is-SpleefX-any-special)
 
 ## I
-* [Installation and basic setup](https://github.com/SpleefX/SpleefX/wiki/Installation-and-basic-setup)
-* [Integrating with MVdW Placeholders](https://github.com/SpleefX/SpleefX/wiki/Integrating-with-MVdW-Placeholders)
+* [Installation and basic setup](Installation-and-basic-setup)
+* [Integrating with MVdW Placeholders](Integrating-with-MVdW-Placeholders)
 
 ## J
-* [Join GUI](https://github.com/SpleefX/SpleefX/wiki/Join-GUI)
+* [Join GUI](Join-GUI)
 
 ## L
-* [Leaderboards](https://github.com/SpleefX/SpleefX/wiki/Leaderboards)
+* [Leaderboards](Leaderboards)
 
 ## M
-* [Make the most out of SpleefX](https://github.com/SpleefX/SpleefX/wiki/Make-the-most-out-of-SpleefX)
+* [Make the most out of SpleefX](Make-the-most-out-of-SpleefX)
 
 ## S
-* [Setup your arena](https://github.com/SpleefX/SpleefX/wiki/Setup-your-arena)
-* [SpleefX-PAPI](https://github.com/SpleefX/SpleefX/wiki/SpleefX-PAPI)
-* [SpleefX-SQL](https://github.com/SpleefX/SpleefX/wiki/SpleefX-SQL)
-* [Statistics GUI](https://github.com/SpleefX/SpleefX/wiki/Statistics-GUI)
+* [Setup your arena](Setup-your-arena)
+* [SpleefX-PAPI](SpleefX-PAPI)
+* [SpleefX-SQL](SpleefX-SQL)
+* [Statistics GUI](Statistics-GUI)
 
 ## T
-* [Triple Arrows](https://github.com/SpleefX/SpleefX/wiki/Triple-Arrows)
-* [Troubleshooting](https://github.com/SpleefX/SpleefX/wiki/Troubleshooting)
+* [Triple Arrows](Triple-Arrows)
+* [Troubleshooting](Troubleshooting)
 
 ## U
-* [Understand extensions](https://github.com/SpleefX/SpleefX/wiki/Understand-extensions)
-* [Understand vectors](https://github.com/SpleefX/SpleefX/wiki/Understand-vectors)
+* [Understand extensions](Understand-extensions)
+* [Understand vectors](Understand-vectors)
 
 ## W
-* [What is an arena?](https://github.com/SpleefX/SpleefX/wiki/What-is-an-arena)
+* [What is an arena?](What-is-an-arena)

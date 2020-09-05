@@ -1,8 +1,8 @@
-This page will cover how to create an extension. [Don't know what an extension is?](https://github.com/SpleefX/SpleefX/wiki/Understand-extensions)
+This page will cover how to create an extension. [Don't know what an extension is?](Understand-extensions)
 
 >**Page Index**:
-> 1. [Prerequisites](https://github.com/SpleefX/SpleefX/wiki/Create-your-very-own-extension#prerequisites)
-> 2. [Add your extension](https://github.com/SpleefX/SpleefX/wiki/Create-your-very-own-extension#add-your-extension)
+> 1. [Prerequisites](Create-your-very-own-extension#prerequisites)
+> 2. [Add your extension](Create-your-very-own-extension#add-your-extension)
 ---
 
 # Prerequisites
@@ -18,4 +18,4 @@ This page will cover how to create an extension. [Don't know what an extension i
  3. Paste the extension text inside your JSON file, and save it.
  4. Load your extension, by either:
     * Restarting your server
-    * Commands, as in: **/spleefx extension load \<extension key>**.
+    * Commands, as in: **/spleefx extension load <extension key>**.

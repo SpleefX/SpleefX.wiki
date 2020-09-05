@@ -1,7 +1,7 @@
 > **Page Index**:
-> 1. [Prerequisites](https://github.com/SpleefX/SpleefX/wiki/Installation-and-basic-setup#prerequisites)
-> 2. [Installation](https://github.com/SpleefX/SpleefX/wiki/Installation-and-basic-setup#installation)
-> 3. [Plugin files](https://github.com/SpleefX/SpleefX/wiki/Installation-and-basic-setup#plugin-files)
+> 1. [Prerequisites](Installation-and-basic-setup#prerequisites)
+> 2. [Installation](Installation-and-basic-setup#installation)
+> 3. [Plugin files](Installation-and-basic-setup#plugin-files)
 ---
 
 # Prerequisites:
@@ -17,7 +17,7 @@
  1. Download the appropriate version of WorldEdit (or its forks). **WorldEdit is required for the plugin to function!**
     * If WorldEdit is not found, SpleefX will print the appropriate version for your server, then it will be disabled.
 
- 2.  Download the latest version of SpleefX and drop it in **\<your server's workspace>/plugins/**
+ 2.  Download the latest version of SpleefX and drop it in **<your server's workspace>/plugins/**
  3. Restart your server in order to get the plugin to load. This will also allow the default file configuration(s) to be generated.
 
 # Plugin files

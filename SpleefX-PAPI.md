@@ -1,9 +1,9 @@
 > **Page Index**:
-> 1. [What is SpleefX-PAPI](https://github.com/SpleefX/SpleefX/wiki/SpleefX-PAPI#what-is-spleefx-papi)
-> 2. [Prerequisites](https://github.com/SpleefX/SpleefX/wiki/SpleefX-PAPI#prerequisites)
-> 3. [Get SpleefX-PAPI](https://github.com/SpleefX/SpleefX/wiki/SpleefX-PAPI#get-spleefx-papi)
+> 1. [What is SpleefX-PAPI](SpleefX-PAPI#what-is-spleefx-papi)
+> 2. [Prerequisites](SpleefX-PAPI#prerequisites)
+> 3. [Get SpleefX-PAPI](SpleefX-PAPI#get-spleefx-papi)
 > 4. [List of SpleefX placeholders
-](https://github.com/SpleefX/SpleefX/wiki/SpleefX-PAPI#list-of-spleefx-placeholders)
+](SpleefX-PAPI#list-of-spleefx-placeholders)
 ---
 
 # What is SpleefX-PAPI?
@@ -25,7 +25,7 @@
 # List of SpleefX placeholders
 
 ## Global statistics
-**General placeholder naming convention**: %spleefx_\<statistic>%
+**General placeholder naming convention**: %spleefx_<statistic>%
 
 | Placeholder | Description |
 | -- | -- |
@@ -38,14 +38,14 @@
 **Note**: Any unknown placeholder (e.g %spleefx_doot%) will default in `0` being returned.
 
 ## Mode-specific statistics
-**General placeholder naming convention**: %spleefx_\<statistic>_\<mode>%
+**General placeholder naming convention**: %spleefx_<statistic>_<mode>%
 
 **Example**: *%spleefx_wins_splegg%* will return the wins only in the splegg mode.
 
 | Placeholder | Description |
 |--|--|
-| **%spleefx_games_played_\<mode>%** | The games played by the player in this mode. |
-| **%spleefx_wins_\<mode>%** | The games won in this mode |
-| **%spleefx_losses_\<mode>%** | The games lost in this mode |
-| **%spleefx_draws_\<mode>%** | The draws in this mode |
-| **%spleefx_blocks_mined_\<mode>%** | The blocks mined by the player in this mode. *In case of splegg, this will represent the amount of blocks destroyed by the player's projectiles.* |
+| **%spleefx_games_played_<mode>%** | The games played by the player in this mode. |
+| **%spleefx_wins_<mode>%** | The games won in this mode |
+| **%spleefx_losses_<mode>%** | The games lost in this mode |
+| **%spleefx_draws_<mode>%** | The draws in this mode |
+| **%spleefx_blocks_mined_<mode>%** | The blocks mined by the player in this mode. *In case of splegg, this will represent the amount of blocks destroyed by the player's projectiles.* |

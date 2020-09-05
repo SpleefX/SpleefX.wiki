@@ -1,9 +1,9 @@
 
-This page will cover how to create an arena. [Don't know what an arena is?](https://github.com/SpleefX/SpleefX/wiki/What-is-an-arena%3F)
+This page will cover how to create an arena. [Don't know what an arena is?](What-is-an-arena%3F)
 
 >**Page Index**:
-> 1. [Prerequisites](https://github.com/SpleefX/SpleefX/wiki/Create-an-arena#prerequisites)
-> 2. [Create your arena](https://github.com/SpleefX/SpleefX/wiki/Create-an-arena#create-your-arena)
+> 1. [Prerequisites](Create-an-arena#prerequisites)
+> 2. [Create your arena](Create-an-arena#create-your-arena)
 ---
 
 # Prerequisites
@@ -17,7 +17,7 @@ This page will cover how to create an arena. [Don't know what an arena is?](http
  3. **Clipboard**: Copy your selection to your WorldEdit clipboard. *Must involve executing //copy or //cut!*
     * *Don't know how to?* [*Watch this video*](https://www.youtube.com/watch?v=qeCU8C5wHSg)
  4. **Create your arena SpleefX-wise**: After selecting and copying your arena, execute the following command:
-> /\<mode> arena create \<arena key> [arena type] \<arena display name>
+> /<mode> arena create <arena key> [arena type] <arena display name>
 > 
 > *Example: /spleef arena create myarena ffa My Arena*
 

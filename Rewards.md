@@ -1,9 +1,9 @@
 This page will contain all details on how to reward winners in arenas.
 
 > **Page Index**:
-> 1. [Notes](https://github.com/SpleefX/SpleefX/wiki/Rewards#notes)
-> 2. [Add rewards](https://github.com/SpleefX/SpleefX/wiki/Rewards#add-rewards)
-> 3. [Examples](https://github.com/SpleefX/SpleefX/wiki/Rewards#examples)
+> 1. [Notes](Rewards#notes)
+> 2. [Add rewards](Rewards#add-rewards)
+> 3. [Examples](Rewards#examples)
 ---
 
 # Notes
@@ -13,7 +13,7 @@ This page will contain all details on how to reward winners in arenas.
  - You can define different rewards according to the position they won in the game. For example, the 1st winner can have high rewards, while the 2nd winner gets less, and so on.
 
 # Add rewards
-1. Head to **/SpleefX/extensions/standard/\<mode>.json**
+1. Head to **/SpleefX/extensions/standard/<mode>.json**
 2. Head to the **runCommandsForTeamWinners** or **runCommandsForFFAWinners** (the one you'd like to configure the rewards for)
 3. Sections:
 

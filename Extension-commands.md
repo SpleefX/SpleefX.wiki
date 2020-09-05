@@ -1,9 +1,9 @@
-This page will cover how to control extensions using commands. [Don't know what an extension is?](https://github.com/SpleefX/SpleefX/wiki/Understand-extensions)
+This page will cover how to control extensions using commands. [Don't know what an extension is?](Understand-extensions)
 
 > **Page Index**:
-> 1. [Load an extension](https://github.com/SpleefX/SpleefX/wiki/Extension-commands#load-an-extension)
-> 2. [Reload an extension](https://github.com/SpleefX/SpleefX/wiki/Extension-commands#reload-an-extension)
-> 3. [Enable/Disable an extension](https://github.com/SpleefX/SpleefX/wiki/Extension-commands#enabledisable-an-extension)
+> 1. [Load an extension](Extension-commands#load-an-extension)
+> 2. [Reload an extension](Extension-commands#reload-an-extension)
+> 3. [Enable/Disable an extension](Extension-commands#enabledisable-an-extension)
 ---
 
 # Load an extension
@@ -15,7 +15,7 @@ To load an extension, make sure it:
  3. No other extension with the same key exists.
 
 After ensuring the above requirements, you can load the extension using the following command:
-> /spleefx extension load \<extension key>
+> /spleefx extension load <extension key>
 >
 > Example: /spleefx extension load flap
 
@@ -23,7 +23,7 @@ After ensuring the above requirements, you can load the extension using the foll
 Reloading an extension means to update the extension's settings without having to restart the server.
 
 To reload an extension, run the following command:
-> /spleefx extension reload \<extension key> [extension type, default "custom"]
+> /spleefx extension reload <extension key> [extension type, default "custom"]
 > 
 > Examples:
 > * Standard extension: /spleefx extension reload splegg standard
@@ -33,9 +33,9 @@ To reload an extension, run the following command:
 To enable or disable an extension, for reasons such as maintenance, run the following command:
 
 ### Enabling
-> /spleefx extension enable \<extension key>
+> /spleefx extension enable <extension key>
 
 ### Disabling
-> /spleefx extension disable \<extension key>
+> /spleefx extension disable <extension key>
 
 Note: Disabling an extension has no "special" effect at all, except that it will disallow players from joining any arenas that use this extension, as it will indicate that the arena is disabled.
