@@ -7,7 +7,7 @@ This way, you would not need to run the spawn-point command for every index indi
 
 # How to use
 
- 1. Run **/\<mode> arena spawnpoint \<arena> _scan_**.
+ 1. Run `/<mode> arena spawnpoint <arena> scan`.
  2. Upon running the command, you will be given 2 tools: 
     1. The region wand
     2. A beacon
