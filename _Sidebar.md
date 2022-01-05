@@ -1,47 +1,29 @@
 
-### Index
+## Getting started
+- [Installation guide](Installation-guide)
+- [Configuration Specifications](Configuration-Specifications)
+- [Command Usage](Command-Usage)
 
-[Home](Home)<br>
-[Pages (A-Z)](Home#pages-a-z)<br>
-[How is SpleefX any special?](How-is-SpleefX-any-special)<br>
-[Feature list](Feature-list)<br>
-[Frequently Asked Questions](Frequently-Asked-Questions)
+## Features
+- [Arena](Arena)
+- [Extension](Extension)
+- [Spectating](Spectating)
+- [Leaderboards](Leaderboards)
+- [Scoreboard (Sidebar)](Scoreboard-(Sidebar))
+- [Teams](Teams)
+- [Game summary](Game-Summary)
+- [Power-ups](Power-ups)
+- [Spawn-point scanner](Spawn-point-Scanner)
+- [Messages](Messages)
 
-### Getting started
+## How-to
+- [Edit an arena's map](Edit-an-arena's-map)
+- [Add rewads](Rewards)
 
-[Installation and basic setup](Installation-and-basic-setup)<br>
-[Commands & Permissions](Commands-&-Permissions)
+## Abilities
+- [Double Jump](Double-Jump)
+- [Triple Arrows](Triple-Arrows)
 
-### Arena
-
-[What is an arena?](What-is-an-arena)<br>
-[Create an arena](Create-an-arena)<br>
-[Setup your arena](Setup-your-arena)
-
-### Extensions
-
-[Understand extensions](Understand-extensions)<br>
-[Create your very own extension](Create-your-very-own-extension)<br>
-[Extension commands](Extension-commands)<br>
-[Extension scoreboards](Extension-scoreboards)
-
-### GUI menus
-
-[Join GUI](Join-GUI)<br>
-[Statistics GUI](Statistics-GUI)
-
-### Abilities
-[Double Jumps](Double-Jumps)<br>
-[Triple Arrows](Triple-Arrows)
-
-### Getting technical
-
-[Understand vectors](Understand-vectors)
-
-### Advanced
-
-[Edit messages](Edit-messages)<br>
-[Troubleshooting](Troubleshooting)<br>
-[Leaderboards](Leaderboards)<br>
-[Edit arena structure](Edit-arena-structure)<br>
-[Make the most out of SpleefX](Make-the-most-out-of-SpleefX)
+## Developer API
+- [Events](Events)
+- [API Usage](API-Usage)<br>

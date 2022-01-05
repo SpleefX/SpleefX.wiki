@@ -1,85 +1,53 @@
-> **Page Index**:
-> 1. [Prerequisites](Leaderboards#prerequisites)
-> 2. [Enable the leaderboards](Leaderboards#enable-the-leaderboards)
-> 3. [Access leaderboards](Leaderboards#access-leaderboards)
-> 4. [Customize the format](Leaderboards#customize-the-format)
----
-This page will include information on how to create access the leaderboards features of SpleefX
+Leaderboards are a feature that allows top players to show-off their statistics in games.
 
-# Prerequisites
+**Leaderboards work only using PlaceholderAPI**: SpleefX hooks into PlaceholderAPI, and with some syntax, you can request `the 9th player in bow spleef wins`, as an example.
 
- - [PlaceholderAPI](https://www.spigotmc.org/resources/6245/)
- - *For SpleefX below 3.8.5-BETA*: [SpleefX-PAPI](https://api.extendedclip.com/expansions/spleefx-papi/): Must be 1.3-SNAPSHOT or newer!
+This allows for utmost support to other leaderboard plugins, as they may be fed the player name for example, to display
 
-# Enable the leaderboards
-Since leaderboards are still in beta and may have performance issues (not visible with servers less than 2000 player-base), they are a use-at-your-own-risk, and must be enabled manually.
-
- 1. Go to **/plugins/SpleefX/config.yml**
- 2. Head to the section `Leaderboards`
-    ```yml
-      # This is in beta, enable at your own risk!!  
-      #  
-      # Note that this section requires PlaceholderAPI
-      Leaderboards:  
-      
-      # Whether should the plugin allow leaderboards.  
-      #
-      # This is not perfectly safe, and may cause the plugin to take some time loading the plugin data.  
-      Enabled: false
-    ```
-3. Set `Enabled` to **true**.
-
-# Access leaderboards
-After installing the latest version of SpleefX-PAPI and ensuring that you have PlaceholderAPI and leaderboards enabled, you can access the leaderboards through PlaceholderAPI, using the following format:
-
-```%spleefx_<statistic>_<leaderboard position>:<mode, or global>:<request>```
-
- - **statistic**: The game statistic you want to sort by. For example, if you want to get the leaderboards of wins, `<statistic>` would be `wins`.
- - **leaderboard position**: The position of the player you want to fetch. For example, the \#1 player will have `<leaderboard position>` set to `1`.
-    - **Note**: Any invalid number, such as -1, 0, etc., will parse to the very last player in the leaderboard.
-- **mode**: The mode you want the top players in. 
-   - For example, Spleef leaderboards would have this set to `spleef`.
-   - If you want global statistics, this would be `global`.
-- **request**: The *thing* you want from the top #n player. Requests are constant operations:
-- 
-| Request | Description |
+### PlaceholderAPI syntax
+To request a leaderboard position, use the following syntax:
+```
+%spleefx_<statistic>_<position>:<request>:<game mode>
+```
+Let's break it down:
+| Parameter | Description |
 |--|--|
-| name | The name of the player holding this position |
-| pos | The position of this player in the leaderboard |
-| stat | The statistic of this player in this leaderboard. For example, if they have 10 wins, this would be 10. |
-| format | A format which can combine all the above. This format can be specified in the config.yml. See the section directly below. |
+| `statistic` | The statistic to request the top players in. See values below. |
+| `position` | The position of the player. `1` will get the #1st player, `2` will get the 2nd, etc. |
+| `request` | What should the placeholder return. See values below. |
+| `game mode` | In what game mode should the top players be retrieved. For example, Spleef would be `spleef`. To get players in ALL modes, use `global` |
 
-# Customize the format
-If you have a plugin which you might want to display all things about the player in (such as their position, name and score), then you can use the `format` request, and customize how it looks in the **config.yml**:
+**Statistics**
+- `games_played`: The total amount of games played
+- `wins`: The player wins
+- `losses`: The player losses
+- `draws`: The player draw matches
+- `blocks_mined`: The blocks that were destroyed or mined
+- `splegg_shots`: The number of splegg eggs shot.
+- `bow_spleef_shots`: The number of bow spleef arrows shot.
+
+**Requests**
+- `name`: Returns the name of the player in that position
+- `score`: Returns the score of the player in that position
+- `format`: Returns a format specified in **config.yml -> Leaderboards -> Format**.
 ```yml
-Leaderboards:
-  
-   # The format, in which PlaceholderAPI will replace the placeholder with.  
-   #  
-   # This is used in the <i>format</i> PAPI request (see below).  
-   #  
-   # An example PAPI expression: %spleefx_wins_1:<request>%  
-   #  
-   # There are 3 requests through PAPI:  
-   # ==  
-   # name: The name of the top #n in the stat  
-   # pos: The position of the top #n in the stat  
-   # score: The score of the top #n in the stat  
-   # format: The format below (to allow more than 1 thing in a single request)  
-   # ==  
-   #  
-   # Inner placeholders:  
-   # {pos} - The player position  
-   # {player} - The player name  
-   # {score} - The player's score in this stat  
-   Format: "&d#{pos} &e{player} &7- &b{score}"
-``` 
+Format: "&6#{pos} &e{player} &7- &f{score}"
+```
 
-**Acceptable placeholders in formats**:
-| Placeholder | Description |
-|--|--|
-| {pos} | The player position in the leaderboard |
-| {player} | The player name |
-| {score} | The player's score in the leaderboard. |
 
-*Colors will be automatically parsed.*
+## Example: Leaderboards with HolographicDisplays
+
+**Prerequisites**:
+- [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)
+- [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays)
+- [Holographic Extensions](https://www.spigotmc.org/resources/holographicextension.18461/)
+
+Create the holograms with the text as demonstrated in the screenshot below
+
+(Text: `%spleefx_wins_1:global:format%`)
+
+![Demo](https://i.imgur.com/2WF3kUo.png)
+
+They should get translated as follows:
+
+![Demo](https://i.imgur.com/RRanNW5.png)

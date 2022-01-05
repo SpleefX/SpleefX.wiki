@@ -1,4 +1,4 @@
-This page describes a newly introduced feature that simplifies setting spawn-points for FFA arenas.
+This page describes a feature that simplifies setting spawn-points for FFA arenas.
 
 # Spawn-Point Scanner
 Spawn-Point Scanner is a feature that allows you to **place beacon blocks and scan them thoroughly in a specific region, in which these beacons will be translated as spawn-point locations.**
