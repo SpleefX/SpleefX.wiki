@@ -1,6 +1,8 @@
 This page will cover how to configure and use the triple arrows ability in bow spleef.
 
-# Configuration
+Triple arrows can be edited in `/SpleefX/extensions/standard/bow_spleef.yml`, `TripleArrows` section.
+
+## Configuration
 | Field | Description |
 |--|--|
 | Enabled | Whether is the ability enabled at all |
