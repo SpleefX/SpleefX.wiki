@@ -15,6 +15,8 @@
 - [Power-ups](Power-ups)
 - [Spawn-point scanner](Spawn-point-Scanner)
 - [Messages](Messages)
+- [Join GUI](Join-GUI)
+- [Statistics GUI](Statistics-GUI)
 
 ## How-to
 - [Edit an arena's map](Edit-an-arena's-map)
