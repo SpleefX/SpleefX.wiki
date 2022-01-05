@@ -17,14 +17,14 @@ It's possible to view statistics for each extension, as well as view global/tota
 
 > `/<mode> stats [player]`
 >
-> Example: /splegg stats
+> Example: /splegg stats<br>
 > Example: /splegg stats Flappy
 
 ### Global
 
 > `/<mode> stats [player] global`
 >
-> Example: /splegg stats global
+> Example: /splegg stats global<br>
 > Example: /splegg stats Flappy global
 >
 > **Note**: The behavior for global statistics will remain the same even if the main command changes, hence it is recommended to create a united alias for one of the global statistics command to avoid confusion.
